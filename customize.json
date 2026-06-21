@@ -1,0 +1,31 @@
+{
+  "greeting": "Hello",
+  "name": " Junior Dav",
+  "greetingText": "So glad to meet the most beautiful you in the most beautiful years",
+  "wishText": "May all your dreams come true and be happy because it’s your special day today",
+  "imagePath": "img/pretty-dav2.png",
+  "text1": "It's your birthday!!! :06/20",
+  "textInChatBox": "Very very very sincerely wish you a happy birthday!!!I hope this year brings you more happiness, success, and beautiful memories.🎉✨",
+  "sendButtonLabel": "Send",
+  "text2": "I want to give you a surprise",
+  "text3": "I thought about it seriously for a long time",
+  "text4": "I realized, I wanted to do something",
+  "text4Adjective": "special",
+  "text5Entry": "Because,",
+  "text5Content": "You are very special to me and I really like you SEM DAV",
+  "smiley": ":)",
+  "bigTextPart1": "S",
+  "bigTextPart2": "O",
+  "wishHeading": "Happy Birthday!",
+  "outroText": "I hope you like this little surprise!",
+  "replayText": "If you like it, you can watch it again! Or just tell me.",
+  "outroSmiley": ":)",
+  "music": "music/Blue-Yung-Kai.mp3",
+  "fonts": [
+  {
+    "name": "Fredoka One",
+    "path": "https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap"
+  }
+]
+}
+
